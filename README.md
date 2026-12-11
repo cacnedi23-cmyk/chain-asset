@@ -1,4 +1,4 @@
-# chain-asset
+ # chain-asset
 
 Community-driven token information repository for [Subscan](https://www.subscan.io). Submit token information via issues, reviewed and merged by the Subscan team.
 
